@@ -16,6 +16,6 @@ def recherche_dichotomique(tableau, cible):
     return -1
 
 
-liste = [42, 7, 19, 3, 25, 8, 61]
-print(recherche_dichotomique(liste, 25))
-print(recherche_dichotomique(liste, 100))
+liste = [45,78,150,67,319,47,15987,62,378,64]
+print(recherche_dichotomique(liste, 64))
+print(recherche_dichotomique(liste, 378))
