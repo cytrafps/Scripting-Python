@@ -1,3 +1,4 @@
+#Fait par Baptiste #GOAT
 def recherche_dichotomique(tableau, cible):
     tableau = sorted(tableau) 
     debut = 0
