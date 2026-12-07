@@ -1,6 +1,5 @@
 # Etudiants
 
-CONSTANT Luka
-JEANRAY Baptiste
-GIRARD Maxime
-
+- CONSTANT Luka
+- JEANRAY Baptiste
+- GIRARD Maxime
