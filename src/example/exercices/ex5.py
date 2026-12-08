@@ -51,7 +51,7 @@ for thread in threads:
 print("Total :", len(tous_les_articles))
 
 
-
+#création de la bdd + insertion des articles
 
 conn = sqlite3.connect("articles.db")
 cursor = conn.cursor()
